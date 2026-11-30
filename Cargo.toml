@@ -1,6 +1,6 @@
 [package]
 name = "mlab-proxmox"
-version = "1.0.0"
+version = "1.0.1"
 edition = "2021"
 description = "CLI over the Proxmox VE REST API, built as a base for passive infrastructure security work"
 license = "MIT"
